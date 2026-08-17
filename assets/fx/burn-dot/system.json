@@ -1,0 +1,80 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 90,
+    "height": 90
+  },
+  "durationMs": 700,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "burn",
+      "shape": "point",
+      "position": [
+        45.0,
+        45.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 20.0
+      },
+      "lifetimeMs": 220.0,
+      "lifetimeSpread": 0.0,
+      "speed": 12.0,
+      "speedSpread": 6.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 45.0,
+      "forces": {},
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 0.5,
+          "to": 0.1
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 1.0,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#ffe0c9",
+            "at": 0.0
+          },
+          {
+            "color": "#ff6b3d",
+            "at": 0.5
+          },
+          {
+            "color": "#7a200a",
+            "at": 1.0
+          }
+        ],
+        "stretch": 1.2
+      }
+    }
+  ],
+  "forces": {
+    "drag": 1.2,
+    "wind": [
+      2.0,
+      5.0,
+      0.0
+    ]
+  },
+  "subEmitters": []
+}
